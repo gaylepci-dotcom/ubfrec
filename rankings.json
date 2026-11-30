@@ -75,7 +75,9 @@
     "status": "Contender",
     "rank": 6,
     "avatarMode": "username",
-    "orgs": []
+    "orgs": [
+      "P4P"
+    ]
   },
   "jay hunter": {
     "displayName": "Jay Hunter",
@@ -83,7 +85,9 @@
     "status": "Contender",
     "rank": 8,
     "avatarMode": "username",
-    "orgs": []
+    "orgs": [
+      "P4P"
+    ]
   },
   "foxley foxington": {
     "displayName": "Foxley Foxington",
@@ -91,6 +95,8 @@
     "status": "Contender",
     "rank": 10,
     "avatarMode": "username",
-    "orgs": []
+    "orgs": [
+      "P4P"
+    ]
   }
 }
