@@ -59,16 +59,6 @@
       "P4P"
     ]
   },
-  "aj davis": {
-    "displayName": "AJ Davis",
-    "style": "",
-    "status": "Contender",
-    "rank": 8,
-    "avatarMode": "username",
-    "orgs": [
-      "P4P"
-    ]
-  },
   "michael chandler": {
     "displayName": "Michael Chandler",
     "style": "",
@@ -78,5 +68,29 @@
     "orgs": [
       "P4P"
     ]
+  },
+  "muba oxmaul": {
+    "displayName": "Muba Oxmaul",
+    "style": "",
+    "status": "Contender",
+    "rank": 6,
+    "avatarMode": "username",
+    "orgs": []
+  },
+  "jay hunter": {
+    "displayName": "Jay Hunter",
+    "style": "",
+    "status": "Contender",
+    "rank": 8,
+    "avatarMode": "username",
+    "orgs": []
+  },
+  "foxley foxington": {
+    "displayName": "Foxley Foxington",
+    "style": "",
+    "status": "Contender",
+    "rank": 10,
+    "avatarMode": "username",
+    "orgs": []
   }
 }
