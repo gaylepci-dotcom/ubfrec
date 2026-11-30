@@ -86,5 +86,18 @@
         "date": "2026-11-30T12:00:00.000Z"
       }
     ]
+  },
+  "1237222759113949215": {
+    "editId": "mx3msjn2gsng",
+    "updatedAt": "2026-11-30T18:58:29.102Z",
+    "set": {
+      "wins": 0,
+      "losses": 1,
+      "draws": 0,
+      "noContests": 0,
+      "kos": 0,
+      "ffw": 0
+    },
+    "addHistory": []
   }
 }
