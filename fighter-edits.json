@@ -99,5 +99,18 @@
       "ffw": 0
     },
     "addHistory": []
+  },
+  "1107360762034405406": {
+    "editId": "mx4x8g3eaz77",
+    "updatedAt": "2026-12-01T16:38:33.338Z",
+    "set": {
+      "wins": 2,
+      "losses": 0,
+      "draws": 0,
+      "noContests": 0,
+      "kos": 1,
+      "ffw": 0
+    },
+    "addHistory": []
   }
 }
