@@ -1298,5 +1298,22 @@
     "kos": 0,
     "lastMatch": null,
     "history": []
+  },
+  "1482806252722590017": {
+    "discordId": "1482806252722590017",
+    "fighterName": "Rae Saint",
+    "robloxUsername": "Red_alt52",
+    "robloxDisplayName": "Rae Saint",
+    "robloxUserId": 7517275251,
+    "robloxAvatarUrl": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-8D3D8FF54B2A598CC0EFF20DD2699181-Png/420/420/AvatarHeadshot/Png/noFilter",
+    "weightClass": null,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "noContests": 0,
+    "kos": 0,
+    "ffw": 0,
+    "lastMatch": null,
+    "history": []
   }
 }
