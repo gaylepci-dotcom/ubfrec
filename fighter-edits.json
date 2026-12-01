@@ -1,14 +1,14 @@
 {
   "1087923564214235207": {
-    "editId": "mx4x96dhfm43",
-    "updatedAt": "2026-12-01T16:39:07.397Z",
+    "editId": "mx4x99s0obaq",
+    "updatedAt": "2026-12-01T16:39:11.808Z",
     "set": {
       "wins": 1,
       "losses": 1,
       "draws": 0,
       "noContests": 0,
       "kos": 0,
-      "ffw": 0
+      "ffw": 1
     },
     "addHistory": [
       {
