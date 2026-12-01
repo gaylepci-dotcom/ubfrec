@@ -152,7 +152,7 @@
     "robloxAvatarUrl": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-D5273C6471366BBD40907392A618A29F-Png/420/420/AvatarHeadshot/Png/noFilter",
     "weightClass": "Welterweight",
     "wins": 0,
-    "losses": 2,
+    "losses": 1,
     "draws": 0,
     "noContests": 0,
     "kos": 0,
@@ -181,7 +181,9 @@
         "round": null,
         "date": "2026-11-07T21:55:34.046Z"
       }
-    ]
+    ],
+    "ffw": 0,
+    "lastEditId": "mx3msjn2gsng"
   },
   "1488864328760426566": {
     "discordId": "1488864328760426566",
@@ -383,7 +385,7 @@
     "robloxUserId": 5059502100,
     "robloxAvatarUrl": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-833745161946A3EF871C06D354E14F7D-Png/420/420/AvatarHeadshot/Png/noFilter",
     "weightClass": "Middleweight",
-    "wins": 3,
+    "wins": 2,
     "losses": 0,
     "draws": 0,
     "noContests": 0,
@@ -421,7 +423,9 @@
         "round": 7,
         "date": "2026-11-28T19:40:43.482Z"
       }
-    ]
+    ],
+    "ffw": 0,
+    "lastEditId": "mx4x8g3eaz77"
   },
   "1234937640512393378": {
     "discordId": "1234937640512393378",
@@ -431,13 +435,31 @@
     "robloxUserId": 5335445444,
     "robloxAvatarUrl": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-DFE72E905726F8409CEC839E072AEC56-Png/420/420/AvatarHeadshot/Png/noFilter",
     "weightClass": "Lightweight",
-    "wins": 0,
+    "wins": 1,
     "losses": 0,
     "draws": 0,
     "noContests": 0,
     "kos": 0,
-    "lastMatch": null,
-    "history": []
+    "lastMatch": {
+      "opponentId": "1533189086230216756",
+      "opponentName": "Leo the 3rd",
+      "result": "win",
+      "method": "ffw",
+      "round": null,
+      "date": "2026-11-30T12:00:00.000Z"
+    },
+    "history": [
+      {
+        "opponentId": "1533189086230216756",
+        "opponentName": "Leo the 3rd",
+        "result": "win",
+        "method": "ffw",
+        "round": null,
+        "date": "2026-11-30T12:00:00.000Z"
+      }
+    ],
+    "ffw": 1,
+    "lastEditId": "mx3ms3rzntor"
   },
   "1340107610409402429": {
     "discordId": "1340107610409402429",
@@ -519,18 +541,18 @@
     "robloxUserId": 1343059111,
     "robloxAvatarUrl": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-AFF87C3DB536ED243B8668A63EC04DAE-Png/420/420/AvatarHeadshot/Png/noFilter",
     "weightClass": "Lightweight",
-    "wins": 0,
+    "wins": 1,
     "losses": 1,
     "draws": 0,
     "noContests": 0,
     "kos": 0,
     "lastMatch": {
-      "opponentId": "1211097776960577546",
-      "opponentName": "RAKYM VEGAS",
-      "result": "loss",
-      "method": "decision",
+      "opponentId": "1104536730461282305",
+      "opponentName": "bud harmon",
+      "result": "win",
+      "method": "ffw",
       "round": null,
-      "date": "2026-11-21T19:39:09.034Z"
+      "date": "2026-11-30T12:00:00.000Z"
     },
     "history": [
       {
@@ -540,8 +562,18 @@
         "method": "decision",
         "round": null,
         "date": "2026-11-21T19:39:09.034Z"
+      },
+      {
+        "opponentId": "1104536730461282305",
+        "opponentName": "bud harmon",
+        "result": "win",
+        "method": "ffw",
+        "round": null,
+        "date": "2026-11-30T12:00:00.000Z"
       }
-    ]
+    ],
+    "ffw": 1,
+    "lastEditId": "mx4x99s0obaq"
   },
   "1568069637382348941": {
     "discordId": "1568069637382348941",
@@ -632,17 +664,17 @@
     "robloxAvatarUrl": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-6F7ED4D7851388D41E2F0AB2FC2A6B63-Png/420/420/AvatarHeadshot/Png/noFilter",
     "weightClass": "Heavyweight",
     "wins": 1,
-    "losses": 0,
+    "losses": 1,
     "draws": 0,
     "noContests": 0,
     "kos": 0,
     "lastMatch": {
-      "opponentId": "1178378157603172437",
-      "opponentName": "Gabriele",
-      "result": "win",
-      "method": "tko",
-      "round": 2,
-      "date": "2026-11-15T18:55:42.148Z"
+      "opponentId": "1234937640512393378",
+      "opponentName": "Muba Oxmaul",
+      "result": "loss",
+      "method": "ffw",
+      "round": null,
+      "date": "2026-11-30T12:00:00.000Z"
     },
     "history": [
       {
@@ -652,8 +684,18 @@
         "method": "tko",
         "round": 2,
         "date": "2026-11-15T18:55:42.148Z"
+      },
+      {
+        "opponentId": "1234937640512393378",
+        "opponentName": "Muba Oxmaul",
+        "result": "loss",
+        "method": "ffw",
+        "round": null,
+        "date": "2026-11-30T12:00:00.000Z"
       }
-    ]
+    ],
+    "ffw": 0,
+    "lastEditId": "mx3ms3rz3a2g"
   },
   "1501633256456458463": {
     "discordId": "1501633256456458463",
@@ -928,12 +970,30 @@
     "robloxAvatarUrl": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-AE149AA89B8781B3C2A0CBFEC7FEC08A-Png/420/420/AvatarHeadshot/Png/noFilter",
     "weightClass": "Welterweight",
     "wins": 0,
-    "losses": 0,
+    "losses": 1,
     "draws": 0,
     "noContests": 0,
     "kos": 0,
-    "lastMatch": null,
-    "history": []
+    "lastMatch": {
+      "opponentId": "1087923564214235207",
+      "opponentName": "Michael Chandler",
+      "result": "loss",
+      "method": "ffw",
+      "round": null,
+      "date": "2026-11-30T12:00:00.000Z"
+    },
+    "history": [
+      {
+        "opponentId": "1087923564214235207",
+        "opponentName": "Michael Chandler",
+        "result": "loss",
+        "method": "ffw",
+        "round": null,
+        "date": "2026-11-30T12:00:00.000Z"
+      }
+    ],
+    "ffw": 0,
+    "lastEditId": "mx3mr2nbaqvv"
   },
   "661697966129807361": {
     "discordId": "661697966129807361",
