@@ -55,18 +55,18 @@
     "robloxUserId": 2879328364,
     "robloxAvatarUrl": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-0756A61CEAF9706312DFD81797E18860-Png/420/420/AvatarHeadshot/Png/noFilter",
     "weightClass": "Heavyweight",
-    "wins": 1,
+    "wins": 2,
     "losses": 1,
     "draws": 0,
     "noContests": 0,
-    "kos": 1,
+    "kos": 2,
     "lastMatch": {
-      "opponentId": "1220525254196199435",
-      "opponentName": "Marr Harmon",
+      "opponentId": "1211097776960577546",
+      "opponentName": "RAKYM VEGAS",
       "result": "win",
       "method": "ko",
       "round": 5,
-      "date": "2026-11-21T19:32:53.797Z"
+      "date": "2026-12-12T19:01:37.841Z"
     },
     "history": [
       {
@@ -84,6 +84,14 @@
         "method": "ko",
         "round": 5,
         "date": "2026-11-21T19:32:53.797Z"
+      },
+      {
+        "opponentId": "1211097776960577546",
+        "opponentName": "RAKYM VEGAS",
+        "result": "win",
+        "method": "ko",
+        "round": 5,
+        "date": "2026-12-12T19:01:37.841Z"
       }
     ]
   },
