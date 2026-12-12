@@ -705,13 +705,29 @@
     "robloxUserId": 1821982818,
     "robloxAvatarUrl": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-1DF227E5AD7FDE4D7EBC3B418B1A33E9-Png/420/420/AvatarHeadshot/Png/noFilter",
     "weightClass": "Featherweight",
-    "wins": 0,
+    "wins": 1,
     "losses": 0,
     "draws": 0,
     "noContests": 0,
     "kos": 0,
-    "lastMatch": null,
-    "history": []
+    "lastMatch": {
+      "opponentId": "1297962446345998368",
+      "opponentName": "Bullet Mohammed",
+      "result": "win",
+      "method": "tko",
+      "round": null,
+      "date": "2026-12-12T18:34:03.722Z"
+    },
+    "history": [
+      {
+        "opponentId": "1297962446345998368",
+        "opponentName": "Bullet Mohammed",
+        "result": "win",
+        "method": "tko",
+        "round": null,
+        "date": "2026-12-12T18:34:03.722Z"
+      }
+    ]
   },
   "1550464553253609492": {
     "discordId": "1550464553253609492",
