@@ -120,17 +120,17 @@
     "robloxAvatarUrl": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-AE09E2A281BF68BD9751C88318EC4549-Png/420/420/AvatarHeadshot/Png/noFilter",
     "weightClass": "Heavyweight",
     "wins": 2,
-    "losses": 0,
+    "losses": 1,
     "draws": 0,
     "noContests": 0,
     "kos": 1,
     "lastMatch": {
-      "opponentId": "1087923564214235207",
-      "opponentName": "Michael Chandler",
-      "result": "win",
-      "method": "decision",
-      "round": null,
-      "date": "2026-11-21T19:39:09.034Z"
+      "opponentId": "1295836674328100940",
+      "opponentName": "Manfrys paul",
+      "result": "loss",
+      "method": "ko",
+      "round": 5,
+      "date": "2026-12-12T19:01:37.841Z"
     },
     "history": [
       {
@@ -148,6 +148,14 @@
         "method": "decision",
         "round": null,
         "date": "2026-11-21T19:39:09.034Z"
+      },
+      {
+        "opponentId": "1295836674328100940",
+        "opponentName": "Manfrys paul",
+        "result": "loss",
+        "method": "ko",
+        "round": 5,
+        "date": "2026-12-12T19:01:37.841Z"
       }
     ]
   },
