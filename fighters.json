@@ -1148,12 +1148,28 @@
     "robloxAvatarUrl": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-5F81B4FE7873FB595CA3C7AB80F3C7B0-Png/420/420/AvatarHeadshot/Png/noFilter",
     "weightClass": "Middleweight",
     "wins": 0,
-    "losses": 0,
+    "losses": 1,
     "draws": 0,
     "noContests": 0,
     "kos": 0,
-    "lastMatch": null,
-    "history": []
+    "lastMatch": {
+      "opponentId": "1503587850543693906",
+      "opponentName": "Nate “The Great” Saint",
+      "result": "loss",
+      "method": "ko",
+      "round": 3,
+      "date": "2026-12-12T18:27:57.238Z"
+    },
+    "history": [
+      {
+        "opponentId": "1503587850543693906",
+        "opponentName": "Nate “The Great” Saint",
+        "result": "loss",
+        "method": "ko",
+        "round": 3,
+        "date": "2026-12-12T18:27:57.238Z"
+      }
+    ]
   },
   "1503587850543693906": {
     "discordId": "1503587850543693906",
