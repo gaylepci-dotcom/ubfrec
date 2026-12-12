@@ -1163,13 +1163,29 @@
     "robloxUserId": 3853929962,
     "robloxAvatarUrl": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-12824FCD00F334CB43DDA3F5DA0D54B5-Png/420/420/AvatarHeadshot/Png/noFilter",
     "weightClass": "Light Heavyweight",
-    "wins": 0,
+    "wins": 1,
     "losses": 0,
     "draws": 0,
     "noContests": 0,
-    "kos": 0,
-    "lastMatch": null,
-    "history": []
+    "kos": 1,
+    "lastMatch": {
+      "opponentId": "1092140957115355296",
+      "opponentName": "Canelo BloxAlverez",
+      "result": "win",
+      "method": "ko",
+      "round": 3,
+      "date": "2026-12-12T18:27:57.238Z"
+    },
+    "history": [
+      {
+        "opponentId": "1092140957115355296",
+        "opponentName": "Canelo BloxAlverez",
+        "result": "win",
+        "method": "ko",
+        "round": 3,
+        "date": "2026-12-12T18:27:57.238Z"
+      }
+    ]
   },
   "1520527422372446310": {
     "discordId": "1520527422372446310",
