@@ -167,18 +167,18 @@
     "robloxUserId": 2358111338,
     "robloxAvatarUrl": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-D5273C6471366BBD40907392A618A29F-Png/420/420/AvatarHeadshot/Png/noFilter",
     "weightClass": "Welterweight",
-    "wins": 0,
+    "wins": 1,
     "losses": 1,
     "draws": 0,
     "noContests": 0,
     "kos": 0,
     "lastMatch": {
-      "opponentId": "1107360762034405406",
-      "opponentName": "Jam Saint",
-      "result": "loss",
-      "method": "decision",
+      "opponentId": "1187158763237539944",
+      "opponentName": "Adic Garcia",
+      "result": "win",
+      "method": "tko",
       "round": null,
-      "date": "2026-11-07T21:55:34.046Z"
+      "date": "2026-12-12T19:01:54.429Z"
     },
     "history": [
       {
@@ -196,6 +196,14 @@
         "method": "decision",
         "round": null,
         "date": "2026-11-07T21:55:34.046Z"
+      },
+      {
+        "opponentId": "1187158763237539944",
+        "opponentName": "Adic Garcia",
+        "result": "win",
+        "method": "tko",
+        "round": null,
+        "date": "2026-12-12T19:01:54.429Z"
       }
     ],
     "ffw": 0,
