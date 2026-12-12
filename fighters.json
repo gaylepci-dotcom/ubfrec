@@ -1164,12 +1164,28 @@
     "robloxAvatarUrl": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-BF65BBCE9242852F402A3A37F4412277-Png/420/420/AvatarHeadshot/Png/noFilter",
     "weightClass": null,
     "wins": 0,
-    "losses": 0,
+    "losses": 1,
     "draws": 0,
     "noContests": 0,
     "kos": 0,
-    "lastMatch": null,
-    "history": []
+    "lastMatch": {
+      "opponentId": "1237222759113949215",
+      "opponentName": "AJ Davis",
+      "result": "loss",
+      "method": "tko",
+      "round": null,
+      "date": "2026-12-12T19:01:54.429Z"
+    },
+    "history": [
+      {
+        "opponentId": "1237222759113949215",
+        "opponentName": "AJ Davis",
+        "result": "loss",
+        "method": "tko",
+        "round": null,
+        "date": "2026-12-12T19:01:54.429Z"
+      }
+    ]
   },
   "1366336508818231316": {
     "discordId": "1366336508818231316",
