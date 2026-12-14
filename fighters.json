@@ -549,13 +549,29 @@
     "robloxUserId": 2453203134,
     "robloxAvatarUrl": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-F05265AA790973569966A0F38B252BB5-Png/420/420/AvatarHeadshot/Png/noFilter",
     "weightClass": "Middleweight",
-    "wins": 0,
+    "wins": 1,
     "losses": 0,
     "draws": 0,
     "noContests": 0,
-    "kos": 0,
-    "lastMatch": null,
-    "history": []
+    "kos": 1,
+    "lastMatch": {
+      "opponentId": "1187158763237539944",
+      "opponentName": "Adic Garcia",
+      "result": "win",
+      "method": "ko",
+      "round": 2,
+      "date": "2026-12-14T19:25:31.979Z"
+    },
+    "history": [
+      {
+        "opponentId": "1187158763237539944",
+        "opponentName": "Adic Garcia",
+        "result": "win",
+        "method": "ko",
+        "round": 2,
+        "date": "2026-12-14T19:25:31.979Z"
+      }
+    ]
   },
   "1087923564214235207": {
     "discordId": "1087923564214235207",
