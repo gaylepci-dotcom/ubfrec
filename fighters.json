@@ -1180,17 +1180,17 @@
     "robloxAvatarUrl": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-BF65BBCE9242852F402A3A37F4412277-Png/420/420/AvatarHeadshot/Png/noFilter",
     "weightClass": null,
     "wins": 0,
-    "losses": 1,
+    "losses": 2,
     "draws": 0,
     "noContests": 0,
     "kos": 0,
     "lastMatch": {
-      "opponentId": "1237222759113949215",
-      "opponentName": "AJ Davis",
+      "opponentId": "1069297322116255854",
+      "opponentName": "Jay Hunter",
       "result": "loss",
-      "method": "tko",
-      "round": null,
-      "date": "2026-12-12T19:01:54.429Z"
+      "method": "ko",
+      "round": 2,
+      "date": "2026-12-14T19:25:31.979Z"
     },
     "history": [
       {
@@ -1200,6 +1200,14 @@
         "method": "tko",
         "round": null,
         "date": "2026-12-12T19:01:54.429Z"
+      },
+      {
+        "opponentId": "1069297322116255854",
+        "opponentName": "Jay Hunter",
+        "result": "loss",
+        "method": "ko",
+        "round": 2,
+        "date": "2026-12-14T19:25:31.979Z"
       }
     ]
   },
