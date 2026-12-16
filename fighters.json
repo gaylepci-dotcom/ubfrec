@@ -745,18 +745,18 @@
     "robloxUserId": 1821982818,
     "robloxAvatarUrl": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-1DF227E5AD7FDE4D7EBC3B418B1A33E9-Png/420/420/AvatarHeadshot/Png/noFilter",
     "weightClass": "Featherweight",
-    "wins": 1,
+    "wins": 2,
     "losses": 0,
     "draws": 0,
     "noContests": 0,
     "kos": 0,
     "lastMatch": {
-      "opponentId": "1297962446345998368",
-      "opponentName": "Bullet Mohammed",
+      "opponentId": "1092140957115355296",
+      "opponentName": "Canelo BloxAlverez",
       "result": "win",
-      "method": "tko",
+      "method": "decision",
       "round": null,
-      "date": "2026-12-12T18:34:03.722Z"
+      "date": "2026-12-16T19:21:20.892Z"
     },
     "history": [
       {
@@ -766,6 +766,14 @@
         "method": "tko",
         "round": null,
         "date": "2026-12-12T18:34:03.722Z"
+      },
+      {
+        "opponentId": "1092140957115355296",
+        "opponentName": "Canelo BloxAlverez",
+        "result": "win",
+        "method": "decision",
+        "round": null,
+        "date": "2026-12-16T19:21:20.892Z"
       }
     ]
   },
