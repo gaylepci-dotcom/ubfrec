@@ -426,17 +426,17 @@
     "robloxAvatarUrl": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-833745161946A3EF871C06D354E14F7D-Png/420/420/AvatarHeadshot/Png/noFilter",
     "weightClass": "Middleweight",
     "wins": 2,
-    "losses": 0,
+    "losses": 1,
     "draws": 0,
     "noContests": 0,
     "kos": 1,
     "lastMatch": {
-      "opponentId": "1522384089980866616",
-      "opponentName": "movsar evelov",
-      "result": "win",
-      "method": "ko",
-      "round": 7,
-      "date": "2026-11-28T19:40:43.482Z"
+      "opponentId": "1340107610409402429",
+      "opponentName": "Muzik Targaryen",
+      "result": "loss",
+      "method": "decision",
+      "round": 9,
+      "date": "2026-12-19T20:12:25.436Z"
     },
     "history": [
       {
@@ -462,6 +462,14 @@
         "method": "ko",
         "round": 7,
         "date": "2026-11-28T19:40:43.482Z"
+      },
+      {
+        "opponentId": "1340107610409402429",
+        "opponentName": "Muzik Targaryen",
+        "result": "loss",
+        "method": "decision",
+        "round": 9,
+        "date": "2026-12-19T20:12:25.436Z"
       }
     ],
     "ffw": 0,
