@@ -962,17 +962,17 @@
     "robloxAvatarUrl": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-179D55D9E4978AEF99484F2A3BCB3621-Png/420/420/AvatarHeadshot/Png/noFilter",
     "weightClass": "Welterweight",
     "wins": 0,
-    "losses": 1,
+    "losses": 2,
     "draws": 0,
     "noContests": 0,
     "kos": 0,
     "lastMatch": {
-      "opponentId": "1482589248078217256",
-      "opponentName": "Devonta tank",
+      "opponentId": "901259593689214987",
+      "opponentName": "Alicia Saint",
       "result": "loss",
       "method": "tko",
       "round": null,
-      "date": "2026-12-12T18:48:08.806Z"
+      "date": "2026-12-19T19:03:55.772Z"
     },
     "history": [
       {
@@ -982,6 +982,14 @@
         "method": "tko",
         "round": null,
         "date": "2026-12-12T18:48:08.806Z"
+      },
+      {
+        "opponentId": "901259593689214987",
+        "opponentName": "Alicia Saint",
+        "result": "loss",
+        "method": "tko",
+        "round": null,
+        "date": "2026-12-19T19:03:55.772Z"
       }
     ]
   },
