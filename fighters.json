@@ -533,13 +533,29 @@
     "robloxUserId": 11477991366,
     "robloxAvatarUrl": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-3B7734B397923446AFA387FAEF9FE5F9-Png/420/420/AvatarHeadshot/Png/noFilter",
     "weightClass": "Lightweight",
-    "wins": 0,
+    "wins": 1,
     "losses": 0,
     "draws": 0,
     "noContests": 0,
-    "kos": 0,
-    "lastMatch": null,
-    "history": []
+    "kos": 1,
+    "lastMatch": {
+      "opponentId": "1553521389099556890",
+      "opponentName": "shayne martin jr",
+      "result": "win",
+      "method": "ko",
+      "round": 3,
+      "date": "2026-12-19T18:56:28.863Z"
+    },
+    "history": [
+      {
+        "opponentId": "1553521389099556890",
+        "opponentName": "shayne martin jr",
+        "result": "win",
+        "method": "ko",
+        "round": 3,
+        "date": "2026-12-19T18:56:28.863Z"
+      }
+    ]
   },
   "1069297322116255854": {
     "discordId": "1069297322116255854",
