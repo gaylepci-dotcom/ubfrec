@@ -104,12 +104,28 @@
     "robloxAvatarUrl": "https://t6.rbxcdn.com/180DAY-87249609dae614261c1058785f217b72",
     "weightClass": "Lightweight",
     "wins": 0,
-    "losses": 0,
+    "losses": 1,
     "draws": 0,
     "noContests": 0,
     "kos": 0,
-    "lastMatch": null,
-    "history": []
+    "lastMatch": {
+      "opponentId": "1545855681901502573",
+      "opponentName": "Draco Fallen",
+      "result": "loss",
+      "method": "ko",
+      "round": 3,
+      "date": "2026-12-19T18:56:28.863Z"
+    },
+    "history": [
+      {
+        "opponentId": "1545855681901502573",
+        "opponentName": "Draco Fallen",
+        "result": "loss",
+        "method": "ko",
+        "round": 3,
+        "date": "2026-12-19T18:56:28.863Z"
+      }
+    ]
   },
   "1211097776960577546": {
     "discordId": "1211097776960577546",
