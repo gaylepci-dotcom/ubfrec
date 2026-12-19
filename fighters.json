@@ -671,18 +671,18 @@
     "robloxUserId": 10926270244,
     "robloxAvatarUrl": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-A5AEDBEFC788A749C02C8A47495805D3-Png/420/420/AvatarHeadshot/Png/noFilter",
     "weightClass": "Lightweight",
-    "wins": 1,
+    "wins": 2,
     "losses": 0,
     "draws": 0,
     "noContests": 0,
     "kos": 0,
     "lastMatch": {
-      "opponentId": "1550464553253609492",
-      "opponentName": "KillerAli",
+      "opponentId": "1187158763237539944",
+      "opponentName": "Adic Garcia",
       "result": "win",
       "method": "tko",
-      "round": 4,
-      "date": "2026-11-28T19:39:47.941Z"
+      "round": null,
+      "date": "2026-12-19T19:27:15.961Z"
     },
     "history": [
       {
@@ -692,6 +692,14 @@
         "method": "tko",
         "round": 4,
         "date": "2026-11-28T19:39:47.941Z"
+      },
+      {
+        "opponentId": "1187158763237539944",
+        "opponentName": "Adic Garcia",
+        "result": "win",
+        "method": "tko",
+        "round": null,
+        "date": "2026-12-19T19:27:15.961Z"
       }
     ]
   },
