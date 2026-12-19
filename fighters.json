@@ -1041,18 +1041,18 @@
     "robloxUserId": 4728263960,
     "robloxAvatarUrl": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-D69670D34102A9E2B9A35EE4C999384E-Png/420/420/AvatarHeadshot/Png/noFilter",
     "weightClass": "Featherweight",
-    "wins": 2,
+    "wins": 3,
     "losses": 1,
     "draws": 0,
     "noContests": 0,
-    "kos": 1,
+    "kos": 2,
     "lastMatch": {
-      "opponentId": "1437237032215904297",
-      "opponentName": "Troy Garcia",
+      "opponentId": "1087923564214235207",
+      "opponentName": "Michael Chandler",
       "result": "win",
-      "method": "tko",
-      "round": null,
-      "date": "2026-12-12T18:48:08.806Z"
+      "method": "ko",
+      "round": 3,
+      "date": "2026-12-19T20:12:01.001Z"
     },
     "history": [
       {
@@ -1078,6 +1078,14 @@
         "method": "tko",
         "round": null,
         "date": "2026-12-12T18:48:08.806Z"
+      },
+      {
+        "opponentId": "1087923564214235207",
+        "opponentName": "Michael Chandler",
+        "result": "win",
+        "method": "ko",
+        "round": 3,
+        "date": "2026-12-19T20:12:01.001Z"
       }
     ]
   },
