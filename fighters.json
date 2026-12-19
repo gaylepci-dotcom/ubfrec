@@ -1585,5 +1585,22 @@
     "ffw": 0,
     "lastMatch": null,
     "history": []
+  },
+  "468951285383561239": {
+    "discordId": "468951285383561239",
+    "fighterName": "Greg Gane",
+    "robloxUsername": "LostCantGame",
+    "robloxDisplayName": "greg",
+    "robloxUserId": 2618770091,
+    "robloxAvatarUrl": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-D42AD53ABC3B04C9964FED96CE128897-Png/420/420/AvatarHeadshot/Png/noFilter",
+    "weightClass": null,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "noContests": 0,
+    "kos": 0,
+    "ffw": 0,
+    "lastMatch": null,
+    "history": []
   }
 }
