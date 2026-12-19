@@ -1467,13 +1467,29 @@
     "robloxUserId": 7815791268,
     "robloxAvatarUrl": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-36E360720D145CC912998CB935E5C468-Png/420/420/AvatarHeadshot/Png/noFilter",
     "weightClass": "Welterweight",
-    "wins": 0,
+    "wins": 1,
     "losses": 0,
     "draws": 0,
     "noContests": 0,
     "kos": 0,
-    "lastMatch": null,
-    "history": []
+    "lastMatch": {
+      "opponentId": "1437237032215904297",
+      "opponentName": "Troy Garcia",
+      "result": "win",
+      "method": "tko",
+      "round": null,
+      "date": "2026-12-19T19:03:55.772Z"
+    },
+    "history": [
+      {
+        "opponentId": "1437237032215904297",
+        "opponentName": "Troy Garcia",
+        "result": "win",
+        "method": "tko",
+        "round": null,
+        "date": "2026-12-19T19:03:55.772Z"
+      }
+    ]
   },
   "1223705831300796631": {
     "discordId": "1223705831300796631",
