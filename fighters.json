@@ -1236,17 +1236,17 @@
     "robloxAvatarUrl": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-BF65BBCE9242852F402A3A37F4412277-Png/420/420/AvatarHeadshot/Png/noFilter",
     "weightClass": null,
     "wins": 0,
-    "losses": 2,
+    "losses": 3,
     "draws": 0,
     "noContests": 0,
     "kos": 0,
     "lastMatch": {
-      "opponentId": "1069297322116255854",
-      "opponentName": "Jay Hunter",
+      "opponentId": "711700547798958110",
+      "opponentName": "Foxley Foxington",
       "result": "loss",
-      "method": "ko",
-      "round": 2,
-      "date": "2026-12-14T19:25:31.979Z"
+      "method": "tko",
+      "round": null,
+      "date": "2026-12-19T19:27:15.961Z"
     },
     "history": [
       {
@@ -1264,6 +1264,14 @@
         "method": "ko",
         "round": 2,
         "date": "2026-12-14T19:25:31.979Z"
+      },
+      {
+        "opponentId": "711700547798958110",
+        "opponentName": "Foxley Foxington",
+        "result": "loss",
+        "method": "tko",
+        "round": null,
+        "date": "2026-12-19T19:27:15.961Z"
       }
     ]
   },
