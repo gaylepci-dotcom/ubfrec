@@ -1299,18 +1299,18 @@
     "robloxUserId": 3853929962,
     "robloxAvatarUrl": "https://tr.rbxcdn.com/30DAY-AvatarHeadshot-12824FCD00F334CB43DDA3F5DA0D54B5-Png/420/420/AvatarHeadshot/Png/noFilter",
     "weightClass": "Light Heavyweight",
-    "wins": 1,
+    "wins": 2,
     "losses": 0,
     "draws": 0,
     "noContests": 0,
-    "kos": 1,
+    "kos": 2,
     "lastMatch": {
-      "opponentId": "1092140957115355296",
-      "opponentName": "Canelo BloxAlverez",
+      "opponentId": "1223705831300796631",
+      "opponentName": "Jake Paul",
       "result": "win",
       "method": "ko",
-      "round": 3,
-      "date": "2026-12-12T18:27:57.238Z"
+      "round": 5,
+      "date": "2026-12-19T18:37:47.172Z"
     },
     "history": [
       {
@@ -1320,6 +1320,14 @@
         "method": "ko",
         "round": 3,
         "date": "2026-12-12T18:27:57.238Z"
+      },
+      {
+        "opponentId": "1223705831300796631",
+        "opponentName": "Jake Paul",
+        "result": "win",
+        "method": "ko",
+        "round": 5,
+        "date": "2026-12-19T18:37:47.172Z"
       }
     ]
   },
