@@ -3,27 +3,7 @@
     "displayName": "Keomen Saint",
     "style": "",
     "status": "Contender",
-    "rank": 1,
-    "avatarMode": "username",
-    "orgs": [
-      "P4P"
-    ]
-  },
-  "jam saint": {
-    "displayName": "Jam Saint",
-    "style": "",
-    "status": "Contender",
-    "rank": 3,
-    "avatarMode": "username",
-    "orgs": [
-      "P4P"
-    ]
-  },
-  "rakym vegas": {
-    "displayName": "RAKYM VEGAS",
-    "style": "",
-    "status": "Contender",
-    "rank": 2,
+    "rank": null,
     "avatarMode": "username",
     "orgs": [
       "P4P"
@@ -33,17 +13,17 @@
     "displayName": "Muzik Targaryen",
     "style": "",
     "status": "Contender",
-    "rank": 4,
+    "rank": null,
     "avatarMode": "username",
     "orgs": [
       "P4P"
     ]
   },
-  "naoya inoue": {
-    "displayName": "Naoya Inoue",
+  "jam saint": {
+    "displayName": "Jam Saint",
     "style": "",
     "status": "Contender",
-    "rank": 5,
+    "rank": null,
     "avatarMode": "username",
     "orgs": [
       "P4P"
@@ -53,27 +33,27 @@
     "displayName": "Manfrys paul",
     "style": "",
     "status": "Contender",
-    "rank": 7,
+    "rank": null,
     "avatarMode": "username",
     "orgs": [
       "P4P"
     ]
   },
-  "michael chandler": {
-    "displayName": "Michael Chandler",
+  "rakym vegas": {
+    "displayName": "RAKYM VEGAS",
     "style": "",
     "status": "Contender",
-    "rank": 9,
+    "rank": null,
     "avatarMode": "username",
     "orgs": [
       "P4P"
     ]
   },
-  "muba oxmaul": {
-    "displayName": "Muba Oxmaul",
+  "devonta tank": {
+    "displayName": "Devonta tank",
     "style": "",
     "status": "Contender",
-    "rank": 6,
+    "rank": null,
     "avatarMode": "username",
     "orgs": [
       "P4P"
@@ -83,17 +63,37 @@
     "displayName": "Jay Hunter",
     "style": "",
     "status": "Contender",
-    "rank": 8,
+    "rank": null,
     "avatarMode": "username",
     "orgs": [
       "P4P"
     ]
   },
-  "foxley foxington": {
-    "displayName": "Foxley Foxington",
+  "muba oxmaul": {
+    "displayName": "Muba Oxmaul",
     "style": "",
     "status": "Contender",
-    "rank": 10,
+    "rank": null,
+    "avatarMode": "username",
+    "orgs": [
+      "P4P"
+    ]
+  },
+  "naoya inoue": {
+    "displayName": "Naoya Inoue",
+    "style": "",
+    "status": "Contender",
+    "rank": null,
+    "avatarMode": "username",
+    "orgs": [
+      "P4P"
+    ]
+  },
+  "draco fallen": {
+    "displayName": "Draco Fallen",
+    "style": "",
+    "status": "Contender",
+    "rank": null,
     "avatarMode": "username",
     "orgs": [
       "P4P"
